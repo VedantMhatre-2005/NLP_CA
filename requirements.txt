@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+shap
+numpy
+pandas
+scikit-learn
+python-dotenv
+torch
+lime
+plotly
+streamlit
+requests
+Pillow

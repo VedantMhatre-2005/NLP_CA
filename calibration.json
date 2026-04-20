@@ -1,0 +1,21 @@
+{
+  "temperature": {
+    "min": 18.31,
+    "max": 69.48
+  },
+  "humidity": {
+    "min": 30.84,
+    "max": 89.57
+  },
+  "gas_level": {
+    "min": 10.8,
+    "max": 395.1
+  },
+  "avg_temp_delta_threshold": 1.91,
+  "base_energy": 0.0,
+  "cooling_energy": 0.0,
+  "temp_energy_weight": 3.24,
+  "max_idle_time": 868.7,
+  "max_energy": 297.0,
+  "gas_threshold": 51.0
+}
